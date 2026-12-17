@@ -1,0 +1,6 @@
+{
+  "name": "Nova Touch",
+  "description": "Full native Android Game Control & Game Space application by NOVA featuring floating overlay, 3-point hold-to-repeat macro engine, touch mapping, sensitivity profiles, Shizuku integration, performance telemetry, and backup/restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
